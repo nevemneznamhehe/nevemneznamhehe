@@ -11,19 +11,19 @@
   <text class="title" x="24" y="31">Language breakdown</text>
   <text class="subtitle" x="24" y="47">Public repos - account + Lineage Panther</text>
   <clipPath id="bar-clip"><rect x="24" y="56" width="292" height="10" rx="5"/></clipPath>
-  <g clip-path="url(#bar-clip)"><rect x="24.00" y="56" width="220.12" height="10" fill="#e34c26"/><rect x="244.12" y="56" width="51.28" height="10" fill="#3178c6"/><rect x="295.40" y="56" width="13.54" height="10" fill="#178600"/><rect x="308.93" y="56" width="3.08" height="10" fill="#3572a5"/><rect x="312.02" y="56" width="1.76" height="10" fill="#0969da"/><rect x="313.77" y="56" width="2.23" height="10" fill="#8b949e"/></g>
+  <g clip-path="url(#bar-clip)"><rect x="24.00" y="56" width="219.44" height="10" fill="#e34c26"/><rect x="243.44" y="56" width="51.13" height="10" fill="#3178c6"/><rect x="294.57" y="56" width="13.49" height="10" fill="#178600"/><rect x="308.06" y="56" width="3.96" height="10" fill="#3572a5"/><rect x="312.03" y="56" width="1.75" height="10" fill="#0969da"/><rect x="313.78" y="56" width="2.22" height="10" fill="#8b949e"/></g>
   <rect x="24" y="75" width="10" height="10" rx="2" fill="#e34c26"/>
   <text class="label" x="42" y="84">HTML</text>
-  <text class="percent" x="316" y="84" text-anchor="end">75.4%</text>
+  <text class="percent" x="316" y="84" text-anchor="end">75.2%</text>
   <rect x="24" y="94" width="10" height="10" rx="2" fill="#3178c6"/>
   <text class="label" x="42" y="103">TypeScript</text>
-  <text class="percent" x="316" y="103" text-anchor="end">17.6%</text>
+  <text class="percent" x="316" y="103" text-anchor="end">17.5%</text>
   <rect x="24" y="113" width="10" height="10" rx="2" fill="#178600"/>
   <text class="label" x="42" y="122">C#</text>
   <text class="percent" x="316" y="122" text-anchor="end">4.6%</text>
   <rect x="24" y="132" width="10" height="10" rx="2" fill="#3572a5"/>
   <text class="label" x="42" y="141">Python</text>
-  <text class="percent" x="316" y="141" text-anchor="end">1.1%</text>
+  <text class="percent" x="316" y="141" text-anchor="end">1.4%</text>
   <rect x="24" y="151" width="10" height="10" rx="2" fill="#0969da"/>
   <text class="label" x="42" y="160">Makefile</text>
   <text class="percent" x="316" y="160" text-anchor="end">0.6%</text>
