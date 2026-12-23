@@ -81,7 +81,15 @@ if not ranked_languages:
     raise RuntimeError("No language data was returned for the public repositories.")
 
 total_bytes = sum(count for _, count in ranked_languages)
-displayed_languages = ranked_languages
+displayed_languages = []
+other_bytes = 0
+for language, byte_count in ranked_languages:
+    if byte_count / total_bytes < 0.005:
+        other_bytes += byte_count
+    else:
+        displayed_languages.append((language, byte_count))
+if other_bytes:
+    displayed_languages.append(("Other", other_bytes))
 chart_height = max(200, 95 + len(displayed_languages) * 19)
 
 colors = {
@@ -145,7 +153,7 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="340" height="{chart_hei
   </style>
   <rect x="0.5" y="0.5" width="339" height="{chart_height - 1}" rx="5" fill="#fffefe" stroke="#e4e2e2"/>
   <text class="title" x="24" y="31">Language breakdown</text>
-  <text class="subtitle" x="24" y="47">{len(repositories)} public repos - {len(displayed_languages)} languages</text>
+  <text class="subtitle" x="24" y="47">{len(repositories)} public repos - {len(ranked_languages)} languages</text>
   <clipPath id="bar-clip"><rect x="{bar_x}" y="56" width="{bar_width}" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar-clip)">{''.join(bar_segments)}</g>
 {chr(10).join(rows)}
