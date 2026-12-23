@@ -1,6 +1,8 @@
 <div align="center">
   <h1>Hi, I'm Florian 👋</h1>
-  <p>Android developer from Slovakia 🇸🇰</p>
+  <p>Android 𖠌 developer and RUST <img width="30" height="20" alt="2382-rustacean" src="https://github.com/user-attachments/assets/342ffe71-0dea-4983-a952-08a02be1625d" />
+ advocate
+ from Slovakia 🇸🇰</p>
 </div>
 
 ## What I'm working on
