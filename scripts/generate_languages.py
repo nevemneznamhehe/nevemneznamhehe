@@ -1,6 +1,8 @@
+import hashlib
 import html
 import json
 import os
+import re
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -164,4 +166,16 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="340" height="{chart_hei
 output_directory = Path(__file__).resolve().parents[1] / "generated"
 output_directory.mkdir(parents=True, exist_ok=True)
 (output_directory / "languages.svg").write_text(svg, encoding="utf-8")
+chart_version = hashlib.sha256(svg.encode("utf-8")).hexdigest()[:12]
+readme_path = output_directory.parent / "README.md"
+readme = readme_path.read_text(encoding="utf-8")
+readme, replacements = re.subn(
+    r'src="(\./generated/languages\.svg)(?:\?v=[a-f0-9]+)?"',
+    lambda match: f'src="{match.group(1)}?v={chart_version}"',
+    readme,
+    count=1,
+)
+if replacements != 1:
+    raise RuntimeError("Could not find the language chart image in README.md.")
+readme_path.write_text(readme, encoding="utf-8")
 print(f"Generated language chart from {len(repositories)} public repositories.")

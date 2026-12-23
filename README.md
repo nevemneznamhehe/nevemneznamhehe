@@ -18,5 +18,5 @@
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nevemneznamhehe&theme=default" alt="Florian's GitHub stats" width="340" height="200" />
-  <img src="./generated/languages.svg" alt="Programming language breakdown" width="340" />
+  <img src="./generated/languages.svg?v=4858f192134d" alt="Programming language breakdown" width="340" />
 </p>
