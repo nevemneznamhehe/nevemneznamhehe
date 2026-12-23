@@ -15,4 +15,4 @@ I'm an Android developer from Slovakia 🇸🇰
 
 ## GitHub stats
 
-![Florian's GitHub stats](https://github-readme-stats.vercel.app/api?username=nevemneznamhehe&show_icons=true&include_all_commits=true&hide_border=true)
+![Florian's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nevemneznamhehe&theme=default)
