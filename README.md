@@ -6,7 +6,7 @@ I'm an Android developer from Slovakia 🇸🇰
 
 - 🦀 Building a Rust port of [ArchiveTuner Desktop](https://github.com/hari45wavin/archivetune-desktop) in my [TunerRust fork](https://github.com/nevemneznamhehe/TunerRust)
 - 🤖 Developing an [owner-locked Copilot CLI Discord bot](https://github.com/nevemneznamhehe/copilot-discord-bot)
-- 📱 Exploring Android development and custom ROMs
+- 🐆 Working on unofficial LineageOS 24.0 for Pixel 7 (panther) with [Lineage Panther](https://github.com/lineage-panther) — [alpha release](https://github.com/lineage-panther/panther-release-24.0)
 
 ## Technologies
 
