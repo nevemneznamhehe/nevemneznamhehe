@@ -1,15 +1,18 @@
 # Hi, I'm Florian 👋
 
-I'm an Android developer based in Slovakia.
+I'm an Android developer from Slovakia 🇸🇰
 
-## About me
+## What I'm working on
 
-- 🧑‍💻 Building Android apps and experimenting with custom ROM development
-- 🔧 Interested in LineageOS, Android, and open-source software
-- 🌐 [My GitHub Pages site](https://neznamnevemhehe.github.io)
+- 🦀 Building a Rust port of [ArchiveTuner Desktop](https://github.com/hari45wavin/archivetune-desktop) in my [TunerRust fork](https://github.com/nevemneznamhehe/TunerRust)
+- 🤖 Developing an [owner-locked Copilot CLI Discord bot](https://github.com/nevemneznamhehe/copilot-discord-bot)
+- 📱 Exploring Android development and custom ROMs
 
-## Tools
+## Technologies
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+
+## GitHub stats
+
+![Florian's GitHub stats](https://github-readme-stats.vercel.app/api?username=nevemneznamhehe&show_icons=true&include_all_commits=true&hide_border=true)
