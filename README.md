@@ -1,6 +1,7 @@
-# Hi, I'm Florian 👋
-
-I'm an Android developer from Slovakia 🇸🇰
+<div align="center">
+  <h1>Hi, I'm Florian 👋</h1>
+  <p>Android developer from Slovakia 🇸🇰</p>
+</div>
 
 ## What I'm working on
 
