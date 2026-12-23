@@ -81,10 +81,8 @@ if not ranked_languages:
     raise RuntimeError("No language data was returned for the public repositories.")
 
 total_bytes = sum(count for _, count in ranked_languages)
-displayed_languages = ranked_languages[:5]
-remaining_bytes = sum(count for _, count in ranked_languages[5:])
-if remaining_bytes:
-    displayed_languages.append(("Other", remaining_bytes))
+displayed_languages = ranked_languages
+chart_height = max(200, 95 + len(displayed_languages) * 19)
 
 colors = {
     "C#": "#178600",
@@ -136,7 +134,7 @@ description = html.escape(
     f"{USERNAME} and {ORGANIZATION}, including forks.",
     quote=True,
 )
-svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" role="img" aria-labelledby="title description">
+svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="340" height="{chart_height}" viewBox="0 0 340 {chart_height}" role="img" aria-labelledby="title description">
   <title id="title">Programming language breakdown</title>
   <desc id="description">{description}</desc>
   <style>
@@ -145,13 +143,13 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewB
     .label, .percent {{ font: 600 12px -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif; fill: #434d58; }}
     .percent {{ fill: #858585; }}
   </style>
-  <rect x="0.5" y="0.5" width="339" height="199" rx="5" fill="#fffefe" stroke="#e4e2e2"/>
+  <rect x="0.5" y="0.5" width="339" height="{chart_height - 1}" rx="5" fill="#fffefe" stroke="#e4e2e2"/>
   <text class="title" x="24" y="31">Language breakdown</text>
-  <text class="subtitle" x="24" y="47">Public repos - account + Lineage Panther</text>
+  <text class="subtitle" x="24" y="47">{len(repositories)} public repos - {len(displayed_languages)} languages</text>
   <clipPath id="bar-clip"><rect x="{bar_x}" y="56" width="{bar_width}" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar-clip)">{''.join(bar_segments)}</g>
 {chr(10).join(rows)}
-  <text class="subtitle" x="24" y="192">Share by repository language bytes - forks included</text>
+  <text class="subtitle" x="24" y="{chart_height - 9}">Share by repository language bytes - forks included</text>
 </svg>
 """
 
