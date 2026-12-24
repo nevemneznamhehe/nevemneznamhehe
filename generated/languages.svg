@@ -11,7 +11,7 @@
   <text class="title" x="24" y="31">Language breakdown</text>
   <text class="subtitle" x="24" y="47">7 public repos - 10 languages</text>
   <clipPath id="bar-clip"><rect x="24" y="56" width="292" height="10" rx="5"/></clipPath>
-  <g clip-path="url(#bar-clip)"><rect x="24.00" y="56" width="207.36" height="10" fill="#e34c26"/><rect x="231.36" y="56" width="50.57" height="10" fill="#3178c6"/><rect x="281.93" y="56" width="13.73" height="10" fill="#dea584"/><rect x="295.67" y="56" width="12.75" height="10" fill="#178600"/><rect x="308.42" y="56" width="3.75" height="10" fill="#3572a5"/><rect x="312.17" y="56" width="1.66" height="10" fill="#8250df"/><rect x="313.82" y="56" width="2.18" height="10" fill="#8b949e"/></g>
+  <g clip-path="url(#bar-clip)"><rect x="24.00" y="56" width="207.28" height="10" fill="#e34c26"/><rect x="231.28" y="56" width="50.55" height="10" fill="#3178c6"/><rect x="281.84" y="56" width="13.73" height="10" fill="#dea584"/><rect x="295.57" y="56" width="12.75" height="10" fill="#178600"/><rect x="308.31" y="56" width="3.86" height="10" fill="#3572a5"/><rect x="312.17" y="56" width="1.65" height="10" fill="#8250df"/><rect x="313.82" y="56" width="2.18" height="10" fill="#8b949e"/></g>
   <rect x="24" y="75" width="10" height="10" rx="2" fill="#e34c26"/>
   <text class="label" x="42" y="84">HTML</text>
   <text class="percent" x="316" y="84" text-anchor="end">71.0%</text>
