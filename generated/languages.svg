@@ -11,10 +11,10 @@
   <text class="title" x="24" y="31">Language breakdown</text>
   <text class="subtitle" x="24" y="47">7 public repos - 8 languages</text>
   <clipPath id="bar-clip"><rect x="24" y="56" width="292" height="10" rx="5"/></clipPath>
-  <g clip-path="url(#bar-clip)"><rect x="24.00" y="56" width="203.72" height="10" fill="#e34c26"/><rect x="227.72" y="56" width="68.08" height="10" fill="#dea584"/><rect x="295.80" y="56" width="12.53" height="10" fill="#178600"/><rect x="308.33" y="56" width="4.25" height="10" fill="#3572a5"/><rect x="312.58" y="56" width="1.63" height="10" fill="#0969da"/><rect x="314.21" y="56" width="1.79" height="10" fill="#8b949e"/></g>
+  <g clip-path="url(#bar-clip)"><rect x="24.00" y="56" width="203.64" height="10" fill="#e34c26"/><rect x="227.64" y="56" width="68.17" height="10" fill="#dea584"/><rect x="295.81" y="56" width="12.53" height="10" fill="#178600"/><rect x="308.34" y="56" width="4.25" height="10" fill="#3572a5"/><rect x="312.58" y="56" width="1.63" height="10" fill="#0969da"/><rect x="314.21" y="56" width="1.79" height="10" fill="#8b949e"/></g>
   <rect x="24" y="75" width="10" height="10" rx="2" fill="#e34c26"/>
   <text class="label" x="42" y="84">HTML</text>
-  <text class="percent" x="316" y="84" text-anchor="end">69.8%</text>
+  <text class="percent" x="316" y="84" text-anchor="end">69.7%</text>
   <rect x="24" y="94" width="10" height="10" rx="2" fill="#dea584"/>
   <text class="label" x="42" y="103">Rust</text>
   <text class="percent" x="316" y="103" text-anchor="end">23.3%</text>
